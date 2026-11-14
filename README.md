@@ -3,7 +3,7 @@
 [![Arduino](https://img.shields.io/badge/MCU-Arduino%20%7C%20ESP32-00979D?logo=arduino)](https://www.arduino.cc/)
 [![RFID](https://img.shields.io/badge/RFID-MFRC522-555)](#how-it-works)
 
-My college canteen had such weak mobile signal that digital payments kept failing and a queue formed just to pay. This system moves payment onto the student's college ID card: recharge once at a station, then tap the card to order. Payment no longer depends on the network, and the queue went down noticeably. Built in my second year (Nov–Dec 2022) with a classmate.
+My college canteen had such weak mobile signal that digital payments kept failing and a queue formed just to pay. This system moves payment onto the student's college ID card: recharge once at a station, then tap the card to order. Payment no longer depends on the network, and the queue went down noticeably. Built in my second year (Nov–Dec 2022) with my classmate Nimish Tiwari.
 
 ## Demo
 
