@@ -37,4 +37,4 @@ Before flashing, copy `secrets.h.example` to `secrets.h` next to the sketch and 
 [Q'Less Pro kiosk](https://github.com/Curious-Utkarsh/qless-pro-ordering-kiosk) · [Spencer Pro 370 pill dispenser](https://github.com/Curious-Utkarsh/spencer-pro-pill-dispenser)
 
 ---
-[Kumar Utkarsh](https://github.com/Curious-Utkarsh) · [LinkedIn](https://www.linkedin.com/in/kumar-utkarsh-124aab227/) · [Portfolio](https://curious-utkarsh.github.io/) · [Builds gallery on mechamindlabs.com](https://www.mechamindlabs.com/projects)
+[Kumar Utkarsh](https://github.com/Curious-Utkarsh) · [LinkedIn](https://www.linkedin.com/in/kumar-utkarsh-124aab227/) · [Portfolio](https://curious-utkarsh.github.io/)
